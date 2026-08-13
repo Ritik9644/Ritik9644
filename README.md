@@ -3,7 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ritik9644&label=Profile%20views&color=0e75b6&style=flat" alt="ritik9644" /> </p>
 
-- 🌱 I’m currently learning **react**
 
 - 📫 How to reach me **ritiksinghrajput139@gmail.com**
 
